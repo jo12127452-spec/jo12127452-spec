@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/jos%C3%A9-pires-83b2a934a">
     <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" />
   </a>
-  <a href="mailto:zezin.roberto@gmail.com">
+  <a href="mailto:jo12127452@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-0A0A0A?style=for-the-badge" alt="E-mail" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=jo12127452-spec&label=VISITAS&color=1a1a1a&style=for-the-badge" alt="Contador de visitas" />
