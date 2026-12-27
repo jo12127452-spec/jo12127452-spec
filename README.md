@@ -8,12 +8,23 @@
   </a>
 </p>
 
-<!-- Card "Sobre mim" 100% dark (local no próprio repositório) -->
+<!-- Contato + Contador de visitas -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/jos%C3%A9-pires-83b2a934a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="mailto:zezin.roberto@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-0A0A0A?style=for-the-badge" alt="E-mail" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=jo12127452-spec&label=VISITAS&color=1a1a1a&style=for-the-badge" alt="Contador de visitas" />
+</p>
+
+<!-- Card "Sobre mim" + progresso CC50 -->
 <p align="center">
   <img src="./sobre.svg" width="100%" alt="Sobre mim" />
 </p>
 
-<!-- Badges preto + branco -->
+<!-- Badges de tecnologias (preto + branco) -->
 <p align="center">
   <img src="https://img.shields.io/badge/C-0A0A0A?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -26,26 +37,37 @@
 
 <br/>
 
-<!-- Repositório em destaque (só PassCheck) -->
+<!-- Repositório em destaque + botões de ação -->
 <p align="center">
   <a href="https://github.com/jo12127452-spec/passcheck">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=jo12127452-spec&repo=passcheck&bg_color=0A0A0A&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626" alt="PassCheck" />
   </a>
 </p>
 
-<!-- Estatísticas e sequência -->
+<p align="center">
+  <a href="https://jo12127452-spec.github.io/passcheck/">
+    <img src="https://img.shields.io/badge/Testar_PassCheck_ao_vivo-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=0A0A0A" alt="Testar PassCheck ao vivo" />
+  </a>
+  <a href="https://github.com/jo12127452-spec/passcheck">
+    <img src="https://img.shields.io/badge/Ver_c%C3%B3digo-0A0A0A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Ver código" />
+  </a>
+</p>
+
+<br/>
+
+<!-- Estatísticas enxutas (sem repetição) -->
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=jo12127452-spec&show_icons=true&bg_color=0A0A0A&title_color=FFFFFF&icon_color=FFFFFF&text_color=B3B3B3&border_color=262626&include_all_commits=true" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jo12127452-spec&layout=compact&bg_color=0A0A0A&title_color=FFFFFF&text_color=B3B3B3&border_color=262626" alt="Linguagens mais usadas" />
 </p>
 
+<!-- Cobrinha dos commits (gerada pela GitHub Action) -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=jo12127452-spec&background=0A0A0A&border=262626&stroke=262626&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=A3A3A3&dates=737373" alt="Sequência de commits" />
-</p>
-
-<!-- Gráfico de atividade -->
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jo12127452-spec&bg_color=0A0A0A&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=262626&border_color=262626&hide_border=false&custom_title=Atividade%20no%20GitHub" alt="Gráfico de atividade" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jo12127452-spec/jo12127452-spec/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jo12127452-spec/jo12127452-spec/output/github-snake-light.svg" />
+    <img alt="Cobrinha comendo os commits" src="https://raw.githubusercontent.com/jo12127452-spec/jo12127452-spec/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <!-- Rodapé -->
